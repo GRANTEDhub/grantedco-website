@@ -148,15 +148,15 @@ var CONFIG = {
   tiers: {
     platform: {
       name: 'Platform',
-      price: '$250', priceUnit: '/mo',
-      blurb: 'Sign up and use IntellEngine, GRANTED\'s grant intelligence platform, on your own.',
+      price: '$500', priceUnit: '/mo',
+      blurb: 'Always know which grants fit you, and which are worth chasing, with IntellEngine, expert-verified matches, and your Grant Roadmap.',
       cta: { label: 'Sign Up for Platform', href: SIGNUP_URL },
       secondary: { label: 'Or schedule a call first', href: CALENDAR_URL, external: true }
     },
     partner: {
       name: 'Partner',
-      price: '$5,000', priceUnit: '/mo',
-      blurb: 'A fractional grants team embedded in your organization: proposal development, consortium strategy, and priority access.',
+      price: '$2,500', priceUnit: '/mo',
+      blurb: 'Your grants office, without the hire: a dedicated GRANTED team runs your grant program end to end.',
       cta: { label: 'Get Started With Partner', href: CALENDAR_URL, external: true }   // no Partner self-serve signup exists; swap href if one is added
     },
     enterprise: {
@@ -173,27 +173,24 @@ var CONFIG = {
      callouts: [{ label, title?, text }]   scope: [strings] (card grid) */
   details: {
     platform: {
-      desc: 'Subscribe to IntellEngine, GRANTED\'s platform that continuously matches, scores, and surfaces grants against your profile, with GRANTED available on call whenever you need writing or strategy help.',
+      desc: 'Always know which grants fit you, and which are worth chasing. IntellEngine and our experts track every opportunity that matches you, and your Roadmap tells you what to pursue and when. When you\'re ready to go after one, we\'re already up to speed.',
       lists: [
-        { label: 'Included', items: ['Live grant alerts', 'Automated concept proposals', 'Grant pipeline CRM', 'AI Proposal Developer', '24/7 GrantBot support'] },
-        { label: 'Free with annual subscription', items: ['Grant Strategy Report', '12-month grant forecast'] },
-        { label: 'Available ad-hoc from GRANTED experts', ad: true, items: ['SME proposal review', 'Strategic grant advisory', 'Grant writing', 'Grant management'] }
+        { label: 'Included', items: ['Grant Roadmap (12-month forecast)', 'IntellEngine access, with live grant alerts', 'Expert-verified matches', '24/7 AI GrantBot'] }
       ],
-      price: { monthly: '$250', annual: '$3,000', save: 'Free report + forecast', note: 'Paid up front for 12 months' },
+      price: { monthly: '$500', annual: '$6,000', save: '', note: '12-month commitment' },
       callouts: [
-        { label: 'Expert help, as needed', text: 'Ad-hoc expert help for Platform subscribers is billed at $100/hr.' },
-        { label: 'Annual subscription perk', text: 'Pay for the year up front and get the Grant Strategy Report and 12-month grant forecast at no additional cost.' }
+        { label: 'Billed as needed', text: 'Grant writing, advisory and other services are billed ad hoc at $100/hr, whenever you request them.' }
       ]
     },
     partner: {
-      desc: 'Engage GRANTED as your turnkey grants office and thought partner, guiding your full grant strategy from search through award.',
+      desc: 'Your grants office, without the hire. A dedicated GRANTED team runs your grant program end to end: we track your pipeline, write up to 10 proposals a year, coordinate your partners and funder relationships, and report your results to leadership monthly and annually. One flat monthly price covers it all.',
       lists: [
-        { label: 'Included: IntellEngine Platform', items: ['Live grant alerts', 'Automated concept proposals', 'Grant pipeline CRM', 'AI Proposal Developer', '24/7 GrantBot support'] },
-        { label: 'Included: GRANTED Experts', items: ['Grant Strategy Report', '12-month grant forecast', 'SME proposal review', 'Strategic grant advisory', 'Grant writing', 'Grant management'] }
+        { label: 'Included', items: ['Grant Roadmap (12-month forecast)', 'IntellEngine access, with live grant alerts', 'Expert-verified matches', '24/7 AI GrantBot'] },
+        { label: 'Plus', items: ['Grant writing', 'Grant advisory hours', 'Priority scheduling', 'Partnership coordination', 'Funder introductions', 'Government relations', 'Monthly and annual reporting'] }
       ],
-      price: { monthly: '$5,000', annual: '$50,000', save: 'Save $10,000', note: 'With 12-month commitment' },
+      price: { monthly: '$2,500', annual: '$30,000', save: 'All-in', note: 'One flat monthly price' },
       callouts: [
-        { label: 'Grant Strategy Report and forecast', title: 'Included', text: 'Included at no additional cost as part of Partner.' }
+        { label: 'Proposals', title: 'Up to 10 a year', text: 'Grant writing for up to 10 proposals a year is included in Partner.' }
       ]
     },
     enterprise: {
@@ -215,8 +212,8 @@ var CONFIG = {
   forcedNote: 'Because you apply on behalf of multiple entities or departments, we recommend Enterprise.',
   // Shown when the selected tier's monthly price (minMonthly) is above the budget answer's budgetMax.
   budgetNotes: {
-    platform: { minMonthly: 250,  text: 'Platform starts at $250/mo, which is above the budget you selected. Scheduling a call is a good way to talk through options.' },
-    partner:  { minMonthly: 5000, text: 'Partner starts at $5,000/mo, which is above the budget you selected. Scheduling a call is a good way to talk through options.' }
+    platform: { minMonthly: 500,  text: 'Platform starts at $500/mo, which is above the budget you selected. Scheduling a call is a good way to talk through options.' },
+    partner:  { minMonthly: 2500, text: 'Partner starts at $2,500/mo, which is above the budget you selected. Scheduling a call is a good way to talk through options.' }
   },
 
   questions: [
@@ -272,9 +269,9 @@ var CONFIG = {
       ] },
     { id: 'budget', text: 'What is your monthly budget for grant support?',
       options: [
-        { label: 'Under $250',          w: { platform: 1 }, budgetMax: 249 },
-        { label: '$250 to $1,000',      w: { platform: 2, partner: 1 }, budgetMax: 1000 },
-        { label: '$1,000 to $5,000',    w: { partner: 3, enterprise: 1 }, budgetMax: 5000 },
+        { label: 'Under $500',          w: { platform: 1 }, budgetMax: 499 },
+        { label: '$500 to $2,500',      w: { platform: 2, partner: 1 }, budgetMax: 2499 },
+        { label: '$2,500 to $5,000',    w: { partner: 3, enterprise: 1 }, budgetMax: 5000 },
         { label: 'More than $5,000',    w: { partner: 1, enterprise: 3 } }
       ] }
   ]
