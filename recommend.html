@@ -140,7 +140,6 @@ fieldset{border:none;min-width:0}
    Users can still pick any tier on the results screen.
    ════════════════════════════════════════════════════════════════════ */
 var CALENDAR_URL = 'https://calendar.app.google/HEknd3kJtuJavsZW7';
-var SIGNUP_URL   = 'https://app.grantedco.com/signup';
 
 var CONFIG = {
   tierOrder: ['platform', 'partner', 'enterprise'],   // lowest → highest; ties resolve to the earlier one
@@ -150,8 +149,7 @@ var CONFIG = {
       name: 'Platform',
       price: '$500', priceUnit: '/mo',
       blurb: 'Always know which grants fit you, and which are worth chasing, with IntellEngine, expert-verified matches, and your Grant Roadmap.',
-      cta: { label: 'Sign Up for Platform', href: SIGNUP_URL },
-      secondary: { label: 'Or schedule a call first', href: CALENDAR_URL, external: true }
+      cta: { label: 'Schedule a Call', href: CALENDAR_URL, external: true }
     },
     partner: {
       name: 'Partner',
